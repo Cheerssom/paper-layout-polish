@@ -10,14 +10,62 @@ Zoom your PDF out to **50%** and look at the page silhouettes: in well-crafted t
 
 ---
 
-## Six Categories of Uneven Whitespace
+## Six Categories of Uneven Whitespace (Before vs. After)
 
-1. **Widows, Orphans & Runt Lines** — Eliminate 1–2 word paragraph "tails" (target **70%–80%+** final-line width; hard floor **50%**) and single-line column/page-top widows by cutting redundancy or pulling in existing facts—never hollow filler.
-2. **Result Plots** — Prevent legends from occluding curves; align subplot heights, axis spines, and tick counts across side-by-side panels; fill column/text width cleanly.
-3. **Architecture & Flow Diagrams** — Prioritize composition (~70%) over styling (~30%): arrange modules into dashed/tinted cards aligned with Method sections inside an elongated rectangular silhouette with uniform spacing.
-4. **Sections, Subsections & Lists** — Replace `\subsubsection` on short 7–8 line blocks with `\paragraph` or `\noindent\textbf`; tighten lists globally via `enumitem` (`\setlist`); avoid non-breaking code tokens (`\texttt{Func()}`) in Method prose.
-5. **Tables** — Unify table font sizes across the entire paper (slightly smaller than body text) and align edges to text margins using `\cmidrule` grouped headers or balanced padding.
-6. **Mathematical Equations** — Catch overflow via `.log` (`detected at line` / `in alignment at lines`) and PDF checks for displaced `(N)` equation numbers; wrap long formulas cleanly with `\begin{align}` at operators without splitting complete mathematical terms.
+### 1. Widows, Orphans & Runt Lines
+Eliminate 1–2 word paragraph "tails" (target **70%–80%+** final-line width; hard floor **50%**) and single-line column/page-top widows by cutting redundancy or pulling in existing facts—never hollow filler.
+
+![Eliminating 1-2 word runt tails](./assets/01_runt_tail.jpg)
+*Left: short 1–2 word tails (`steps.`, `loss.`). Right: tightened phrasing pulls them onto the preceding line.*
+
+![Fixing single-line column-top widows](./assets/02_column_widow.jpg)
+*Left: a single isolated widow line at the top of the next column. Right: adjusted phrasing retains at least two lines together.*
+
+---
+
+### 2. Result Plots
+Prevent legends from occluding curves; align subplot heights, axis spines, and tick counts across side-by-side panels; fill column/text width cleanly.
+
+![Result plot visual alignment](./assets/03_result_plots.jpg)
+*Left: mismatched panel heights and legend occluding curves. Right: aligned axes, harmonized ticks, and clean legend placement.*
+
+---
+
+### 3. Architecture & Flow Diagrams
+Prioritize composition (~70%) over styling (~30%): arrange modules into dashed/tinted cards aligned with Method sections inside an elongated rectangular silhouette with uniform spacing.
+
+![Architecture and flowchart composition](./assets/04_flowchart_layout.jpg)
+*Left: L-shaped arrangement leaving a large empty void. Right: modular rectangular cards aligned with Method sections and even spacing.*
+
+---
+
+### 4. Sections, Subsections & Lists
+Replace `\subsubsection` on short 7–8 line blocks with `\paragraph` or `\noindent\textbf`; tighten lists globally via `enumitem` (`\setlist`); avoid non-breaking code tokens (`\texttt{Func()}`) in Method prose.
+
+![Replacing subsubsection with bold paragraph leads](./assets/05_sections_paragraph.jpg)
+*Left: `\subsubsection` headings add excess vertical whitespace around short paragraphs. Right: compact `\paragraph` / `\noindent\textbf` leads.*
+
+![Tightening lists and avoiding code-style texttt spacing gaps](./assets/06_lists_texttt.jpg)
+*Left: non-breaking `\texttt` tokens stretch word spacing and default list spacing leaves wide gaps. Right: normal prose/math notation and compact lists.*
+
+---
+
+### 5. Tables & Margin Alignment
+Unify table font sizes across the entire paper (slightly smaller than body text) and align edges to text margins using `\cmidrule` grouped headers or balanced padding.
+
+![Table font consistency and grouped cmidrule headers](./assets/07_tables_alignment.jpg)
+*Left: mismatched table font sizes and cramped or narrow layouts. Right: grouped `\cmidrule` headers, consistent fonts, and margin-aligned edges.*
+
+![Aligning figures and tables to text margins](./assets/08_figure_margin.jpg)
+*Left: narrow figure floating mid-text with 20%–30% dead side margins. Right: full-width alignment flush with text margins.*
+
+---
+
+### 6. Mathematical Equations
+Catch overflow via `.log` (`detected at line` / `in alignment at lines`) and PDF checks for displaced `(N)` equation numbers; wrap long formulas cleanly with `\begin{align}` at operators without splitting complete mathematical terms.
+
+![Wrapping long equations cleanly with align](./assets/09_equation_align.jpg)
+*Left: wide equation pushes numbering onto a separate line below. Right: operator-anchored `\begin{align}` break keeps both formula and number within margins.*
 
 ---
 
@@ -79,6 +127,7 @@ paper-layout-polish/
 │   └── checklist.md         # LaTeX patterns, Do/Don't phrasing rules, and camera-ready checklist
 ├── scripts/
 │   └── audit_paper.py       # Automated .tex / .log / .pdf layout audit & 50% contact-sheet tool
+├── assets/                  # Visual before/after examples for the 6 uneven-whitespace categories
 ├── README.md
 ├── README_ZH.md
 └── LICENSE
@@ -88,7 +137,7 @@ paper-layout-polish/
 
 ## Acknowledgements
 
-The visual layout philosophy and six-category taxonomy in this skill are inspired by the original post on Xiaohongshu ([source](https://xhslink.cn/o/3BDZx28rLWM); web repost: [消除文章的不均匀空白](https://louaq.io/posts/e76071eaa3b7/)).
+The visual layout philosophy, six-category taxonomy, and visual comparison figures are adapted from the original Xiaohongshu article by **叫我Alonzo就好了** ([original post](https://xhslink.cn/o/3BDZx28rLWM); web repost: [消除文章的不均匀空白](https://louaq.io/posts/e76071eaa3b7/)).
 
 ## License
 
