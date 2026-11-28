@@ -144,8 +144,6 @@ paper-layout-polish/
 
 The visual layout philosophy, six-category taxonomy, and visual comparison figures are adapted from the original Xiaohongshu article by **叫我Alonzo就好了** ([original post](https://xhslink.cn/o/3BDZx28rLWM); web repost: [消除文章的不均匀空白](https://louaq.io/posts/e76071eaa3b7/)).
 
-Co-created with **Gemini** and **Claude**.
-
 ## License
 
 [MIT](./LICENSE)

@@ -144,8 +144,6 @@ paper-layout-polish/
 
 本 Skill 的视觉排版理念、六类不均匀空白分类体系及文中对比示例图均源自小红书作者 **叫我Alonzo就好了** 的原贴（[原文链接](https://xhslink.cn/o/3BDZx28rLWM)；网页转载整理版：[《消除文章的不均匀空白》](https://louaq.io/posts/e76071eaa3b7/)）。
 
-共创者：**Gemini** & **Claude**。
-
 ## 开源协议
 
 [MIT](./LICENSE)
