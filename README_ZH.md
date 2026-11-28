@@ -2,7 +2,7 @@
 
 [English](./README.md) | 中文
 
-**核心理念：把不均匀空白从文章里彻底“消除”，而不只是“减少”。**
+**核心理念：把不均匀空白从文章里彻底“消除”。**
 
 判断一篇学术论文排版是否美观，最直观的方法是把 PDF 缩放到 **50%**，只看整页的版面轮廓：真正耐看的顶会与期刊论文，每一栏文字和图表都会拼合成边缘锋利、深浅一致的矩形色块；空白只存在于规整的栏间中缝、页边距以及恰到好处的段落过渡处。
 
@@ -88,7 +88,12 @@ git clone https://github.com/Cheerssom/paper-layout-polish.git ~/.gemini/config/
 git clone https://github.com/Cheerssom/paper-layout-polish.git ~/.claude/skills/paper-layout-polish
 ```
 
-### Codex / 项目本地 Skill
+### Codex
+```bash
+git clone https://github.com/Cheerssom/paper-layout-polish.git ~/.codex/skills/paper-layout-polish
+```
+
+### 项目本地 Skill
 克隆到项目根目录下的 `.agents/skills/paper-layout-polish`（或 `.claude/skills/paper-layout-polish`）即可。安装后直接对助手说“用 `paper-layout-polish` 检查并精修这篇论文的排版”。
 
 ---
@@ -138,6 +143,8 @@ paper-layout-polish/
 ## 致谢
 
 本 Skill 的视觉排版理念、六类不均匀空白分类体系及文中对比示例图均源自小红书作者 **叫我Alonzo就好了** 的原贴（[原文链接](https://xhslink.cn/o/3BDZx28rLWM)；网页转载整理版：[《消除文章的不均匀空白》](https://louaq.io/posts/e76071eaa3b7/)）。
+
+共创者：**Gemini** & **Claude**。
 
 ## 开源协议
 

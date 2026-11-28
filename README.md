@@ -88,7 +88,12 @@ git clone https://github.com/Cheerssom/paper-layout-polish.git ~/.gemini/config/
 git clone https://github.com/Cheerssom/paper-layout-polish.git ~/.claude/skills/paper-layout-polish
 ```
 
-### Codex / Workspace-Local
+### Codex (Global)
+```bash
+git clone https://github.com/Cheerssom/paper-layout-polish.git ~/.codex/skills/paper-layout-polish
+```
+
+### Workspace-Local
 Clone into your workspace's `.agents/skills/paper-layout-polish` (or `.claude/skills/paper-layout-polish`). Once installed, ask your agent to *"audit paper layout"* or *"polish this paper using paper-layout-polish"*.
 
 ---
@@ -138,6 +143,8 @@ paper-layout-polish/
 ## Acknowledgements
 
 The visual layout philosophy, six-category taxonomy, and visual comparison figures are adapted from the original Xiaohongshu article by **叫我Alonzo就好了** ([original post](https://xhslink.cn/o/3BDZx28rLWM); web repost: [消除文章的不均匀空白](https://louaq.io/posts/e76071eaa3b7/)).
+
+Co-created with **Gemini** and **Claude**.
 
 ## License
 
